@@ -8,7 +8,9 @@ const items = images.map(image => ({
   src: image.getAttribute('src'),
   alt: image.alt,
   title: image.dataset.title || 'Updating Project Soon',
-  subtitle: image.dataset.description || 'Project details, source code, and demos will be shared here soon.'
+  subtitle: image.dataset.description || 'Project details, source code, and demos will be shared here soon.',
+  github: image.dataset.github,
+  demo: image.dataset.demo
 }));
 
 function enableFallback() {
@@ -79,8 +81,8 @@ function ProjectGallery() {
             <h2>{item.title}</h2>
             <p>{item.subtitle}</p>
             <div className="project-actions">
-              <button className="github-button" type="button" disabled>GitHub · Soon</button>
-              <button type="button" disabled>Demo · Soon</button>
+              <a className="github-button" href={item.github} target="_blank" rel="noopener">GitHub</a>
+              <a href={item.demo} target="_blank" rel="noopener">Live Demo</a>
             </div>
           </div>
         )}

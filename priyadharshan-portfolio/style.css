@@ -538,9 +538,9 @@ section[id] {
 .project-caption h2 { margin-top: 0; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 500; }
 .project-caption > p { margin: 12px auto 0; max-width: 560px; color: #bdbdbd; font-size: 1rem; line-height: 1.6; }
 .project-actions { display: flex; justify-content: center; gap: 16px; margin-top: 22px; }
-.project-actions button { min-height: 44px; padding: 10px 20px; border: 1px solid #555; border-radius: 10px; color: #aaa; background: transparent; font: inherit; }
+.project-actions a { display: inline-flex; align-items: center; text-decoration: none; pointer-events: auto; min-height: 44px; padding: 10px 20px; border: 1px solid #555; border-radius: 10px; color: #aaa; background: transparent; font: inherit; }
 .project-actions .github-button { border-color: #507388; }
-.project-actions button:disabled { cursor: not-allowed; }
+.project-actions a:hover, .project-actions a:focus-visible { color: #fff; }
 .project-caption > .project-help { margin-top: 24px; font-size: .85rem; color: #999; }
 @media (prefers-reduced-motion: reduce) {
   .project-caption--active { animation: none; }

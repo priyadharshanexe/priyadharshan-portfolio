@@ -88,7 +88,7 @@ Portfolio/
 
 ## Current status
 
-The project carousel currently uses six local mockups and displays **Updating Project Soon**. These images are placeholders, not completed project screenshots. Repository and demo buttons remain disabled until real links are added. Replace the preview images and project content when ready.
+The project carousel shows Relay, HAR Triage and Motorlane (each twice, to fill the six slots), with links to their source code and live demos.
 
 The contact form opens a prefilled draft in the visitor's configured email application. It does not send messages directly; the visitor reviews and sends the draft from their email app.
 
