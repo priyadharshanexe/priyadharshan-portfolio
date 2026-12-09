@@ -82,7 +82,7 @@ function ProjectGallery() {
             <p>{item.subtitle}</p>
             <div className="project-actions">
               <a className="github-button" href={item.github} target="_blank" rel="noopener">GitHub</a>
-              <a href={item.demo} target="_blank" rel="noopener">Live Demo</a>
+              {item.demo && <a href={item.demo} target="_blank" rel="noopener">Live Demo</a>}
             </div>
           </div>
         )}
